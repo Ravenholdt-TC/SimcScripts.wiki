@@ -40,8 +40,8 @@ soulbind2:
       simcString: "323090"
       requires:
         soulbind: Marileth
-    - name: Social Butterfly
-      simcString: "319210"
+    - name: Virtual NOOP Slot
+      hidden: true
       requires:
         soulbind: Dreamweaver
     - name: Deeper Daggers Conduit
