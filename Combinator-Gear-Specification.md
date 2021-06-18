@@ -29,6 +29,7 @@ Elements in the list of options can have the following settings.
 - `simcString` (String): The simc input for this option and the corresponding simcSlot in the parent. (The part after `slot=` only.)
 - `replace` (String): Not used by Combinator but by the Generator which injects Conduits as of Shadowlands.
 - `requires` (Hash): Here you can specify requirements for this option to be counted as a valid combination. You can specify checks for everything that came in a combinatorSlot used BEFORE this one. Requirements for a slot can be a single string or an array of Strings. Also, requirements for `spec` are supported and checked against the simc spec string in the profile used to run the sim.
+- `additionalInput` (Hash): Additional sim setting to set with this option selected. Uses the keys `simcSlot` and `simcString` inside it.
 
 Example:
 
@@ -53,4 +54,11 @@ soulbind2:
           - Nadjia
           - Theotar
         spec: subtlety
+    - name: Additonal Input Demo
+      simcString: "party_favors"
+      requires:
+        soulbind: Theotar
+      additionalInput:
+        - simcSlot: shadowlands.party_favor_type
+          simcString: versatility
 ```
